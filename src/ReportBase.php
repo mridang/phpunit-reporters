@@ -12,7 +12,7 @@ class ReportBase
     /**
      * Names the report.
      */
-    public static function label(): string
+    public function label(): string
     {
         return 'report';
     }

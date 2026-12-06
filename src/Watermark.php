@@ -10,6 +10,6 @@ namespace Mridang\PHPUnitReporters;
 enum Watermark: string
 {
     case Low = 'low';
-    case High = 'high';
+    case High = 'good';
     case Unknown = 'unknown';
 }

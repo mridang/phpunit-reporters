@@ -30,7 +30,7 @@ final readonly class CoverageMetrics
      * @return float The percentage of covered items (0.0 to 100.0).
      *               Returns 0.0 if there are no items to cover.
      */
-    public function getPercentage(): float
+    protected function getPercentage(): float
     {
         if ($this->total === 0) {
             return 0.0;

@@ -10,7 +10,7 @@ namespace Mridang\PHPUnitReporters;
 final class Tally
 {
     public function __construct(
-        public readonly int $count,
+        public int $count,
     ) {
     }
 }

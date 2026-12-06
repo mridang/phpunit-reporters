@@ -10,7 +10,7 @@ use Symfony\Component\Console\Output\ConsoleOutput;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Terminal;
 
-class JestReporter
+abstract class JestReporter
 {
     private const int TAB_SIZE = 2;
     private const int TABLE_BORDER_PADDING = 16;

@@ -25,11 +25,7 @@ abstract class JestReporter
     ) {
     }
 
-    public function printCoverageSummaryExternal(string $cloverReportPath): void
-    {
-        $this->cloverReportPath = $cloverReportPath;
-        $this->printCoverageSummary();
-    }
+    abstract public function printCoverageSummaryExternal(string $cloverReportPath): void;
 
     public function printCoverageSummary(): void
     {

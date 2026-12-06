@@ -9,6 +9,7 @@ namespace Mridang\PHPUnitReporters;
  *
  * @template T of float
  * @template U
+ * @template V
  */
 final class Pair
 {

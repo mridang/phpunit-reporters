@@ -11,7 +11,7 @@ final class Tally
 {
     public function __construct(
         public int $count,
-        public int $step = 1,
+        public int $step,
     ) {
     }
 }

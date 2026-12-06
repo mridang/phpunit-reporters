@@ -48,7 +48,7 @@ class CoverageReport
      *
      * @throws RuntimeException If the XML cannot be parsed.
      */
-    protected function parse(): void
+    private function parse(): void
     {
         $contents = file_get_contents($this->cloverReportPath);
 

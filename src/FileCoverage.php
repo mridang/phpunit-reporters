@@ -27,4 +27,9 @@ final readonly class FileCoverage
         public array $uncoveredLines = [],
     ) {
     }
+
+    public function describe(): string
+    {
+        return 'file';
+    }
 }

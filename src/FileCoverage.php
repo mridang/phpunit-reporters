@@ -24,7 +24,6 @@ final readonly class FileCoverage
         public CoverageMetrics $statements,
         public CoverageMetrics $branches,
         public CoverageMetrics $lines,
-        public ?CoverageMetrics $functions = null,
         public array $uncoveredLines = [],
     ) {
     }

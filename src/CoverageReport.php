@@ -16,7 +16,7 @@ use SimpleXMLElement;
  * coverage metrics for each file, including statements, branches/methods,
  * lines, and uncovered line numbers.
  */
-class CoverageReport
+class CoverageReport extends ReportBase
 {
     /** @var array<string, FileCoverage> Parsed file coverage data. */
     private array $files = [];

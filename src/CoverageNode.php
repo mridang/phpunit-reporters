@@ -53,7 +53,7 @@ final class CoverageNode
      *
      * @return int The depth (0 for root, 1 for first level, etc.).
      */
-    public function getDepth(): int
+    public function getDepth(): int|null
     {
         $depth = 0;
         $node = $this->parent;

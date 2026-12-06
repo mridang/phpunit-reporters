@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Mridang\PHPUnitReporters;
 
 /**
- * Colour band for a coverage percentage.
+ * Colour band for a coverage percentage, from low to high.
  */
 enum Watermark: string
 {

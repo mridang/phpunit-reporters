@@ -21,7 +21,7 @@ class JestReporter
 
     public function __construct(
         private readonly OutputInterface $output = new ConsoleOutput(),
-        private readonly ?int $terminalWidth = null
+        private readonly int|string|null $terminalWidth = null
     ) {
     }
 

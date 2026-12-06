@@ -21,7 +21,7 @@ final readonly class FileCoverage
      * @param list<int>       $uncoveredLines Line numbers without coverage.
      */
     public function __construct(
-        public CoverageMetrics|null $statements,
+        public CoverageMetrics $statements,
         public CoverageMetrics $branches,
         public CoverageMetrics $lines,
         public array $uncoveredLines = [],

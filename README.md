@@ -14,21 +14,42 @@ Add the package to your project:
 composer require --dev mridang/phpunit-reporters
 ```
 
+Then register the extension in your `phpunit.xml`. PHPUnit only loads extensions that are listed here, so the table does not appear without this step:
+
+```xml
+<phpunit>
+  <!-- ... -->
+  <extensions>
+    <bootstrap class="Mridang\PHPUnitReporters\JestReporterExtension"/>
+  </extensions>
+</phpunit>
+```
+
 Then run your tests with coverage:
 
 ```bash
 vendor/bin/phpunit --coverage-clover build/coverage/clover.xml
 ```
 
-The Jest-style coverage table will automatically appear at the end of your test run.
+The Jest-style coverage table appears at the end of your test run.
 
 #### Options
 
-The plugin automatically detects terminal width and formats output accordingly. Coverage data is read from PHPUnit's clover.xml report, so use standard PHPUnit coverage options:
+The extension reads coverage data from the clover.xml report that PHPUnit writes, at the end of the run. By default it reads `build/coverage/clover.xml`. To use a different file, set the optional `cloverPath` parameter. It must match the path you pass to `--coverage-clover`:
+
+```xml
+<extensions>
+  <bootstrap class="Mridang\PHPUnitReporters\JestReporterExtension">
+    <parameter name="cloverPath" value="build/logs/clover.xml"/>
+  </bootstrap>
+</extensions>
+```
 
 ```bash
-vendor/bin/phpunit --coverage-clover build/coverage/clover.xml
+vendor/bin/phpunit --coverage-clover build/logs/clover.xml
 ```
+
+If the file does not exist, the extension prints a notice instead of the table. The table fits itself to the terminal width.
 
 Ensure Xdebug or PCOV is installed and configured for coverage collection.
 

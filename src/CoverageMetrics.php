@@ -9,6 +9,8 @@ namespace Mridang\PHPUnitReporters;
  *
  * This immutable value object holds the total number of coverable items
  * and how many were actually covered during test execution.
+ *
+ * @internal Used by the reporter only; not part of the public API.
  */
 final readonly class CoverageMetrics
 {

@@ -9,6 +9,8 @@ namespace Mridang\PHPUnitReporters;
  *
  * This immutable value object holds all coverage metrics for a source file
  * as parsed from a clover.xml report.
+ *
+ * @internal Used by the reporter only; not part of the public API.
  */
 final readonly class FileCoverage
 {

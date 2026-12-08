@@ -10,6 +10,11 @@ use Symfony\Component\Console\Output\ConsoleOutput;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Terminal;
 
+/**
+ * Renders a clover.xml coverage report as a Jest/Istanbul style console table.
+ *
+ * @internal Used by JestReporterExtension; not part of the public API.
+ */
 abstract class JestReporter
 {
     private const int TAB_SIZE = 2;
@@ -19,14 +24,28 @@ abstract class JestReporter
     private string $cloverReportPath;
     private int $maxUncoveredWidth = 0;
 
+    /**
+     * @param OutputInterface $output        Where the table is written.
+     * @param int|null        $terminalWidth Width to fit the table to; detected when null.
+     */
     public function __construct(
         private readonly OutputInterface $output = new ConsoleOutput(),
         private readonly ?int $terminalWidth = null
     ) {
     }
 
+    /**
+     * Reads the given clover.xml report and prints the coverage table.
+     *
+     * @param string $cloverReportPath Path to the clover.xml file written by PHPUnit.
+     */
     abstract public function printCoverageSummaryExternal(string $cloverReportPath): void;
 
+    /**
+     * Prints the coverage table for the report path set by printCoverageSummaryExternal().
+     *
+     * Prints a notice instead when the report file does not exist.
+     */
     public function printCoverageSummary(): void
     {
         $this->output->writeln('');

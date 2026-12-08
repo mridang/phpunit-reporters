@@ -28,7 +28,8 @@
         "icanhazstring/composer-unused": "^0.9.3",
         "phpstan/phpstan": "^1.12",
         "phpstan/phpstan-symfony": "^1.4",
-        "rector/rector": "^1.2"
+        "rector/rector": "^1.2",
+        "phpdocumentor/shim": "^3.10"
     },
     "autoload": {
         "psr-4": {
@@ -49,14 +50,16 @@
         "rector": "rector process",
         "phpstan": "phpstan analyse --memory-limit=-1",
         "format": "php-cs-fixer fix",
-        "depcheck": "composer-unused"
+        "depcheck": "composer-unused",
+        "docs": "phpdoc run --directory=src --target=build/docs --cache-folder=build/phpdoc-cache --no-interaction"
     },
     "config": {
         "platform": {
             "php": "8.3.0"
         },
         "allow-plugins": {
-            "php-http/discovery": true
+            "php-http/discovery": true,
+            "phpdocumentor/shim": true
         },
         "process-timeout": 600
     },

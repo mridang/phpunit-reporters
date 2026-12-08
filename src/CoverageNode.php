@@ -12,6 +12,8 @@ use const DIRECTORY_SEPARATOR;
  * This class builds a hierarchical tree structure from flat file coverage
  * data, enabling display of coverage metrics at both file and directory
  * levels, similar to Istanbul's text reporter.
+ *
+ * @internal Used by the reporter only; not part of the public API.
  */
 final class CoverageNode
 {

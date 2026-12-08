@@ -20,7 +20,7 @@ Then register the extension in your `phpunit.xml`. PHPUnit only loads extensions
 <phpunit>
   <!-- ... -->
   <extensions>
-    <bootstrap class="Mridang\PHPUnitReporters\JestReporterExtension"/>
+    <bootstrap class="Mridang\PHPUnitReporters\CoverageTableExtension"/>
   </extensions>
 </phpunit>
 ```
@@ -39,7 +39,7 @@ The extension reads coverage data from the clover.xml report that PHPUnit writes
 
 ```xml
 <extensions>
-  <bootstrap class="Mridang\PHPUnitReporters\JestReporterExtension">
+  <bootstrap class="Mridang\PHPUnitReporters\CoverageTableExtension">
     <parameter name="cloverPath" value="build/logs/clover.xml"/>
   </bootstrap>
 </extensions>

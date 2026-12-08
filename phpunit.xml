@@ -15,7 +15,7 @@
     </testsuite>
   </testsuites>
   <extensions>
-    <bootstrap class="Mridang\PHPUnitReporters\JestReporterExtension">
+    <bootstrap class="Mridang\PHPUnitReporters\CoverageTableExtension">
       <parameter name="cloverPath" value="build/coverage/clover.xml"/>
     </bootstrap>
   </extensions>

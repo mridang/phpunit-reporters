@@ -17,7 +17,7 @@ use PHPUnit\TextUI\Configuration\Configuration;
  * the same path as the optional cloverPath parameter
  * (default build/coverage/clover.xml).
  */
-final class JestReporterExtension implements Extension
+final class CoverageTableExtension implements Extension
 {
     /**
      * Registers the subscriber that prints the coverage table.

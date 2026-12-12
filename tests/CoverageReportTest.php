@@ -77,7 +77,7 @@ final class CoverageReportTest extends TestCase
     public function testGetTotalCoverageReturnsCorrectData(): void
     {
         $report = new CoverageReport($this->mockCloverReportPath);
-        $totals = $report->getTotalCoverage();
+        $totals = $report->getOverallCoverage();
 
         $this->assertEquals(8, $totals->statements->total);
         $this->assertEquals(6, $totals->statements->covered);

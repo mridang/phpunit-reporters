@@ -134,7 +134,7 @@ class CoverageReport
      *
      * @return FileCoverage Aggregated coverage metrics.
      */
-    public function getTotalCoverage(): FileCoverage
+    public function getOverallCoverage(): FileCoverage
     {
         $statements = CoverageMetrics::zero();
         $branches = CoverageMetrics::zero();

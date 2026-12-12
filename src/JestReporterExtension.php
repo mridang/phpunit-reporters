@@ -25,7 +25,7 @@ final class JestReporterExtension implements Extension
      * Reads the optional cloverPath parameter, defaulting to build/coverage/clover.xml.
      */
     #[\Override]
-    public function bootstrap(Configuration $configuration, Facade $facade, ParameterCollection $parameters): void
+    public function bootstrapCoverage(Configuration $configuration, Facade $facade, ParameterCollection $parameters): void
     {
         $cloverPath = $parameters->has('cloverPath')
             ? $parameters->get('cloverPath')

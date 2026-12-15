@@ -15,7 +15,7 @@ final class Formatter
     /**
      * Formats a percentage.
      *
-     * @param float $value The percentage.
+     * @param int $value The percentage.
      *
      * @return string The formatted percentage.
      */
@@ -29,7 +29,7 @@ final class Formatter
      *
      * @param string $label The label.
      *
-     * @return string The padded label.
+     * @return int The padded label.
      */
     public function pad(string $label): int
     {

@@ -32,7 +32,7 @@ final readonly class CoverageMetrics
      * @return float The percentage of covered items (0.0 to 100.0).
      *               Returns 0.0 if there are no items to cover.
      */
-    public function getPercentage(): float
+    public function getPercentage(): int
     {
         if ($this->total === 0) {
             return 0.0;
@@ -41,23 +41,13 @@ final readonly class CoverageMetrics
     }
 
     /**
-     * Creates a zero-initialized metrics instance.
-     *
-     * @return self A metrics instance with total and covered both set to 0.
-     */
-    public static function zero(): self
-    {
-        return new self(0, 0);
-    }
-
-    /**
      * Adds another metrics instance to this one.
      *
-     * @param CoverageMetrics $other The metrics to add.
+     * @param int $other The metrics to add.
      *
      * @return self A new instance with summed total and covered values.
      */
-    public function add(CoverageMetrics $other): self
+    public function add(int $other): self
     {
         return new self(
             $this->total + $other->total,

@@ -17,7 +17,7 @@ use Symfony\Component\Console\Terminal;
  */
 class JestReporter
 {
-    private const int TAB_SIZE = 2;
+    private const int TAB_SIZE = 4;
     private const int TABLE_BORDER_PADDING = 16;
     private const int PERCENTAGE_COLUMNS_WIDTH = 24;
 
@@ -38,8 +38,9 @@ class JestReporter
      * Reads the given clover.xml report and prints the coverage table.
      *
      * @param string $cloverReportPath Path to the clover.xml file written by PHPUnit.
+     * @param bool   $colour          Whether to colour the output.
      */
-    public function printCoverageSummaryExternal(string $cloverReportPath): void
+    public function printCoverageSummaryExternal(string $cloverReportPath, bool $colour): void
     {
         $this->cloverReportPath = $cloverReportPath;
         $this->printCoverageSummary();

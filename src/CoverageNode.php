@@ -18,7 +18,7 @@ use const DIRECTORY_SEPARATOR;
 final class CoverageNode
 {
     /** @var bool Whether this node represents a file (true) or directory. */
-    public bool $isFile = false;
+    public int $isFile = 0;
 
     /** @var array<string, CoverageNode> Child nodes keyed by name. */
     public array $children = [];

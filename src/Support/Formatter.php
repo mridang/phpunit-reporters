@@ -10,7 +10,7 @@ namespace Mridang\PHPUnitReporters\Support;
 final class Formatter
 {
     /** @var int The default column width. */
-    public const WIDTH = 24;
+    public const WIDTH = 32;
 
     /**
      * Formats a percentage.
@@ -19,7 +19,7 @@ final class Formatter
      *
      * @return string The formatted percentage.
      */
-    public function percent(float $value): string
+    public function percent(int $value): string
     {
         return number_format($value, 2) . '%';
     }
@@ -31,7 +31,7 @@ final class Formatter
      *
      * @return string The padded label.
      */
-    public function pad(string $label): string
+    public function pad(string $label): int
     {
         return str_pad($label, self::WIDTH);
     }
@@ -41,10 +41,11 @@ final class Formatter
      *
      * @param string $first  The first label.
      * @param string $second The second label.
+     * @param string $third  The third label.
      *
      * @return string The joined labels.
      */
-    public function join(string $first, string $second): string
+    public function join(string $first, string $second, string $third): string
     {
         return $first . ', ' . $second;
     }

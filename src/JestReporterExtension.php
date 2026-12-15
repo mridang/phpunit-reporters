@@ -19,6 +19,31 @@ use PHPUnit\TextUI\Configuration\Configuration;
  */
 final class JestReporterExtension implements Extension
 {
+    /** @var string The default clover path. */
+    public const DEFAULT_PATH = 'build/coverage/clover.xml';
+
+    /**
+     * Returns the name of the extension.
+     *
+     * @return string The name.
+     */
+    public function name(): string
+    {
+        return 'jest';
+    }
+
+    /**
+     * Returns the clover path.
+     *
+     * @param string $dir The directory.
+     *
+     * @return string The path.
+     */
+    public function path(string $dir): string
+    {
+        return $dir . '/clover.xml';
+    }
+
     /**
      * Registers the subscriber that prints the coverage table.
      *
